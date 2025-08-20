@@ -1,16 +1,15 @@
-Nuestra idea es desarrollar una aplicación móvil enfocada en la compra de ropa importada desde Estados Unidos. Muchas veces las personas quieren acceder a las mejores marcas, outlets y ofertas, pero se encuentran con trabas como procesos de compra complicados, costos de envío poco claros o la falta de confianza en cómo recibirán sus productos.
+Nuestro proyecto trata del desarrollo de una aplicación móvil enfocada en la compra de ropa importada desde Estados Unidos. Muchas veces las personas quieren acceder a las mejores marcas, outlets y ofertas, pero se encuentran con trabas como procesos de compra complicados, costos de envío poco claros o la falta de confianza en cómo recibirán sus productos.
 
-Lo que queremos con nuestra app es que cada usuario pueda crear su propio *casillero virtual*. Allí podrán guardar las prendas que les interesen y, a partir de ese casillero, nosotros nos encargamos de gestionar la compra para que puedan acceder fácilmente a productos exclusivos.
+Lo que buscamos con nuestra app es que cada usuario pueda crear su propio *casillero virtual*. Allí podrán guardar las prendas que les interesen y, a partir de ese casillero, nosotros nos encargamos de gestionar la compra para que puedan acceder fácilmente a productos exclusivos sin preocuparse por los procesos de importación.
 
-Además, queremos darle un valor agregado con un módulo de inteligencia artificial que permita a los usuarios ver cómo se vería una prenda en su propio cuerpo. La idea es que puedan subir su imagen y que la app genere un modelo donde la prenda se acople a su figura, dándoles la posibilidad de “probarse” la ropa de forma virtual antes de comprarla.
+Además, la aplicación sugerirá al cliente cuántas prendas caben en una caja dependiendo del peso. Como en la importación los costos están directamente relacionados con el peso del paquete, el sistema le indicará al usuario el cálculo estimado de su envío, ayudándole a organizar mejor sus compras y a tener claridad sobre el valor que deberá pagar por la importación.
 
 Con la aplicación los usuarios podrán:
 
 * Crear y administrar su casillero virtual.
 * Explorar ofertas, marcas y productos de outlets internacionales.
-* Visualizar un modelo virtual de cómo les quedaría una prenda.
+* Recibir sugerencias sobre cuántas prendas caben en una caja según el peso y el costo del envío.
 * Editar o eliminar productos de su casillero en cualquier momento.
 * Buscar prendas por nombre, marca o categoría.
 
-En resumen, queremos que nuestra app ofrezca una experiencia de compra distinta: más fácil, confiable y personalizada, uniendo el comercio electrónico con inteligencia artificial para cambiar la manera en que las personas adquieren ropa importada.
-
+En resumen, nuestro proyecto busca ofrecer una experiencia de compra más sencilla, confiable y personalizada, acercando a las personas a la moda internacional sin las dificultades que normalmente implica comprar ropa importada, y con la ventaja de tener claridad sobre el costo real de traer sus prendas.
