@@ -1,4 +1,4 @@
-## Proyecto Casillero Virtual para Ropa Importada
+## Proyecto: Casillero Virtual para Ropa Importada
 
 |Integrante|Correo|Rol|
 |--|--|--|
