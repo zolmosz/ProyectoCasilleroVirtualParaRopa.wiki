@@ -2,4 +2,9 @@
 
 
 |Concepto|Descripción|Observaciones|
-|Usuario|
+Usuario   Representa a las personas que usan la aplicación para comprar ropa importada Cada usuario gestiona su propio casillero.
+
+
+
+
+
