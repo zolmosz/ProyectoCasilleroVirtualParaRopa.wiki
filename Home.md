@@ -1,5 +1,5 @@
 ## Proyecto: Casillero Virtual para Ropa Importada
-
+Este proyecto consistirá en el desarrollo de una app movil para gestionar las compras de prendas de vestir desde el exterior, los miembros que realizaraán dicho proyecto son:
 |Integrante|Correo|Rol|
 |--|--|--|
 |Tania Catalina Lugo Hernández|tlugoh@ucentral.edu.co|Desarrolladora|
