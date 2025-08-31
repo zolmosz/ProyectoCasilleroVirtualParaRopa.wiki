@@ -1,8 +1,12 @@
 | Código | Descripción | Rol | Usuario Funcional |
 |--------|-------------|-----|-------------------|
 | RQ-1   | Permitir a los usuarios registrarse ingresando un nombre de usuario único, correo electrónico y contraseña. El sistema validará los datos y, si algún campo no cumple con los requisitos, mostrará un mensaje de error. | Usuario | Cliente |
-| RQ-2   | Permitir a los usuarios registrados iniciar sesión ingresando su nombre de usuario y contraseña. Si las credenciales son correctas, se redirigirá al panel del cliente. En caso contrario, se mostrará un mensaje de error. | Usuario | Cliente |
-| RQ-3   | Permitir a los clientes crear y administrar su casillero virtual, donde podrán agregar, editar o eliminar prendas seleccionadas antes de realizar la importación. | Usuario | Cliente |
+| RQ-2   | Permitir a los usuarios registrados iniciar sesión ingresando su nombre de usuario y contraseña. Si las credenciales son correctas, se redirigirá al panel del cliente. En caso contrario, se mostrará un mensaje de error y se solicitará que registre correctamente los datos. | Usuario | Cliente |
+| RQ-3   | Permitir a los clientes crear y administrar su casillero virtual donde podrán agregar, editar o eliminar prendas seleccionadas antes de realizar la importación. | Usuario | Cliente |
 | RQ-4   | Permitir a los clientes visualizar un catálogo de prendas filtrando por marca, talla, color, precio y tipo de prenda. | Usuario | Cliente |
-| RQ-5   | Calcular de forma automática el peso total de las prendas en el casillero y sugerir cuántas prendas caben por caja según su límite de peso. | Usuario | Cliente |
-| RQ-6   | Permitir a los clientes consultar el costo estimado de la importación según el peso total de la caja y el número de prendas incluidas. | Usuario | Cliente |
+| RQ-5   | El sistema debe permitir que de no estar disponible una prenda en el catalogo, esta aparezca con el texto "agotado", con ello al seleccionar la prenda, el usuario tendrá la posibilidad de activar una notificación del sistema que sirva de recordatorio para cuando se encuentre disponible nuevamente. | Usuario | Cliente |
+| RQ-6   | En el panel de Casillero Virtual se permitirá calcular de forma automática el peso total de las prendas en el casillero virtual y sugerir cuántas prendas caben por caja según su límite de peso. | Usuario | Cliente |
+| RQ-7   | Desde el panel del casillero virtual se permitirá a los clientes consultar el costo estimado de la importación según el peso total de la caja y el número de prendas incluidas. | Usuario | Cliente |
+| RQ-8   | Una ves seleccionadas todas las prendas a comprar desde el panel del casillero virtual, al aprobar la compra se mostrará una ventana de resumen de todos los productos a pagar, en esta se incluirá información de peso, costo, tipo de prendas, lugar de entrega y tiempo estimado de llegada. | Usuario | Cliente |
+| RQ-9   | El sistema debe permitir al usuario cancelar o modificar la compra en la ventana de resumen si ocurre un cambio de opinión a último momento. | Sistema | Cliente |
+| RQ-10   | El sistema debe permitir al usuario cerrar sesión de la plataforma en cualquier momento exceptuando durante el proceso de aprobación de una compra. | Sistema| Cliente |
