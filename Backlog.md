@@ -16,7 +16,6 @@
 | HU012 | Recibir notificaciones de estado | M | X |   |   |
 | HU013 | Consultar historial de compras | M |   | X |   |
 | HU014 | Aplicar cupones o descuentos | S |   | X |   |
-| HU015 | Evaluar experiencia de compra | S |   | X |   |
 
 PHU* = Puntos de Historia de Usuario (Story Points)  
 S = Small, M = Medium, L = Large
@@ -44,8 +43,6 @@ S = Small, M = Medium, L = Large
 | HU010 | Editar perfil personal | M |   |
 | HU011 | Gestionar métodos de pago | L |   |
 | HU013 | Consultar historial de compras | M |   |
-| HU014 | Aplicar cupones o descuentos | S |   |
-| HU015 | Evaluar experiencia de compra | S |   |
 
 ## TAREAS
 
