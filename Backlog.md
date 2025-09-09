@@ -10,7 +10,7 @@
 | HU006 | Buscar productos específicos | M |   | X |   |   | Nicolas |
 | HU007 | Calcular capacidad de envío | M |   |   | X |   | Tania |
 | HU008 | Calcular costo de envío estimado | L |   |   | X |   | Nicolas |
-| HU009 | Confirmar compra desde el casillero | L |   |   | X |   | Nicolas |
+| HU009 | Confirmar compra desde el casillero | L |   |   | X |   | Tania |
 | HU010 | Editar perfil personal | M |   |   |   | X | Tania |
 | HU011 | Gestionar métodos de pago | L |   |   |   | X | Nicolas |
 | HU012 | Recibir notificaciones de estado | M | X |   |   |   | Nicolas |
