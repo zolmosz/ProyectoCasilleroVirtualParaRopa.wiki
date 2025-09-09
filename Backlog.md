@@ -15,7 +15,6 @@
 | HU011 | Gestionar métodos de pago | L |   | X |   |
 | HU012 | Recibir notificaciones de estado | M | X |   |   |
 | HU013 | Consultar historial de compras | M |   | X |   |
-| HU014 | Aplicar cupones o descuentos | S |   | X |   |
 
 PHU* = Puntos de Historia de Usuario (Story Points)  
 S = Small, M = Medium, L = Large
