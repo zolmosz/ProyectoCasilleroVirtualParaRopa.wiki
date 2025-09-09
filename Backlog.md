@@ -16,8 +16,6 @@
 | HU012 | Recibir notificaciones de estado | M | X |   |   |
 | HU013 | Consultar historial de compras | M |   | X |   |
 
-PHU* = Puntos de Historia de Usuario (Story Points)  
-S = Small, M = Medium, L = Large
 
 # Sprint Backlog (1)
 
