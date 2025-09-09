@@ -13,7 +13,7 @@
 | HU009 | Confirmar compra desde el casillero | L |   |   | X |   | Nicolas |
 | HU010 | Editar perfil personal | M |   |   |   | X | Tania |
 | HU011 | Gestionar métodos de pago | L |   |   |   | X | Nicolas |
-| HU012 | Recibir notificaciones de estado | M | X |   |   |   | Tania |
+| HU012 | Recibir notificaciones de estado | M | X |   |   |   | Nicolas |
 | HU013 | Consultar historial de compras | M |   |   |   | X | Nicolas |
 
 
