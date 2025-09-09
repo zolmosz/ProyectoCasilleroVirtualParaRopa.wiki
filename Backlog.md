@@ -20,3 +20,15 @@
 
 PHU* = Puntos de Historia de Usuario (Story Points)  
 S = Small, M = Medium, L = Large
+
+
+# Sprint Backlog (1)
+
+| Código | HU | PHU* | Responsable |
+|--------|----|------|-------------|
+| HU001 | Registrar usuario en la aplicación móvil | M | Equipo Backend |
+| HU002 | Inicio de sesión | S | Equipo Backend |
+| HU004 | Crear y administrar casillero virtual | L | Equipo Frontend |
+| HU007 | Calcular capacidad de envío | M | Equipo Backend |
+| HU012 | Recibir notificaciones de estado | M | Equipo Backend |
+
