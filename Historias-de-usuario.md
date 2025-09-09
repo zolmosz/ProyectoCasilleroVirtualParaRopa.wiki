@@ -1,4 +1,3 @@
-# Historias de Usuario
 
 | Código | Nombre | Descripción |
 |--------|---------|-------------|
@@ -15,3 +14,4 @@
 | HU011 | Gestionar métodos de pago | Como usuario quiero registrar, actualizar o eliminar mis métodos de pago (tarjeta de crédito, débito u otros), para poder realizar compras de manera segura y flexible. |
 | HU012 | Recibir notificaciones de estado | Como usuario quiero recibir notificaciones sobre el estado de mis pedidos (confirmación, envío, llegada a mi casillero, entrega final), para estar informado en todo momento del progreso de mi compra. |
 | HU013 | Consultar historial de compras | Como usuario quiero consultar mi historial de compras e importaciones anteriores, para llevar un control de lo que he adquirido y revisar detalles de pedidos pasados. |
+
