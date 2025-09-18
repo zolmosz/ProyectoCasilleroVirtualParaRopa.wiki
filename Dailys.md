@@ -1,7 +1,7 @@
 ## Dailys del desarrollo del proyecto
 En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto 
 
-**Daily N°1**
+<font color="blue">**DAILY N°1**</font>
 
 **Fecha:** 18/09/2025
 
