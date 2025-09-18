@@ -3,9 +3,10 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 **DAILY N°1**
 
-**Fecha:** 18/09/2025
-**Invitados:** (product Owner) Tania Catalina Lugo Hernández
-**Asistentes:** (Developer) Nicolás Ramírez Olmos
+**Fecha:** 18/09/2025 **Hora: 9:00**
+---
+**Invitados:** N.A.
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
