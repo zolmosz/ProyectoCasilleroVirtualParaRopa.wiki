@@ -2,11 +2,11 @@
 En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto 
 
 **N°1**
-\n
+
 **Fecha:** 18/09/2025
-\n
+
 **Invitados:** (product Owner) Tania Catalina Lugo Hernández
-\n
+
 **Asistentes:** (Developer) Nicolás Ramírez Olmos
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
