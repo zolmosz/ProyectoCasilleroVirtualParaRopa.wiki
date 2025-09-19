@@ -11,4 +11,5 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
 |HU001|Tania Catalina Lugo Hernández|(redactar)|(redactar)|(redactar)|
-|HU002|Nicolás Ramírez Olmos|(redactar)|(redactar)|(redactar)|
+|HU002|Tania Catalina Lugo Hernández|(redactar)|(redactar)|(redactar)|
+|HU003|Nicolás Ramírez Olmos| Realice los servicios del backend funcionando integramente|no hubo bloqueante|Realizar la pantalla frontend para juntar con el backedn|
