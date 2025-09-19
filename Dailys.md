@@ -12,4 +12,4 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |--|--|--|--|--|
 |HU001|Tania Catalina Lugo Hernández|(redactar)|(redactar)|(redactar)|
 |HU002|Tania Catalina Lugo Hernández|(redactar)|(redactar)|(redactar)|
-|HU003|Nicolás Ramírez Olmos| Realice los servicios del backend funcionando integramente|no hubo bloqueante|Realizar la pantalla frontend para juntar con el backedn|
+|HU004|Nicolás Ramírez Olmos| Realice los servicios del backend funcionando integramente|no hubo bloqueante|Realizar la pantalla frontend para juntar con el backedn|
