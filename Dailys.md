@@ -1,6 +1,17 @@
 ## Dailys del desarrollo del proyecto
 En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto 
 
+# **DAILY N°2**
+
+**Fecha:** 20/09/2025 **Hora: 9:00**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+
 # **DAILY N°1**
 
 **Fecha:** 18/09/2025 **Hora: 9:00**
