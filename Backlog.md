@@ -14,8 +14,8 @@
 |[HU010](HU010)| Confirmar compra desde el casillero | L |   |   | X |   | Tania |
 |[HU011](HU011)| Editar perfil personal | M |   |   |   | X | Tania |
 |[HU012](HU012)| Gestionar métodos de pago | L |   |   |   | X | Nicolas |
-|[HU013](HU013)| Recibir notificaciones de estado | M |  |   | X |   | Tania |
-|[HU014](HU014)| Consultar historial de compras | M |   |   |   | X | Nicolas |
+|[HU013](HU013)| Recibir notificaciones de estado | M |  |   | X |   | Nicolas |
+|[HU014](HU014)| Consultar historial de compras | M |   |   |   | X | Tania |
 
 
 
