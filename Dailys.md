@@ -3,7 +3,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 # **DAILY N°2**
 
-**Fecha:** 20/09/2025 **Hora: 9:00**
+**Fecha:** 22/09/2025 **Hora: 13:00**
 ---
 **Invitados:** N.A.
 
@@ -11,6 +11,10 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
+|HU001|Tania Catalina Lugo Hernández| No pude avanzar en esta ocasión de manera significativa sin embargo las pantallas de los mockup están completas| Trabajo relacionado con otra asignatura| Realizar lo restante del backend revisar en detalle la próximo HU|
+|HU002|Tania Catalina Lugo Hernández| No pude avanzar en esta ocasión de manera significativa | Trabajo relacionado con otra asignatura | terminar las pruebas de la HU y poder implementar el frontend|
+|HU004|Nicolás Ramírez Olmos| No pude avanzar en esta ocasión de manera significativa | Situación personal que me impidió trabajar |Realizar el desarrollo del próximo HU correspondiente|
+|HU005|Nicolás Ramírez Olmos| No avance en el desarrollo de la HU actual | Situación personal que me impidió trabajar | Terminar lo correspondiente a la HU 005|
 
 # **DAILY N°1**
 
@@ -22,7 +26,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU001|Tania Catalina Lugo Hernández| Ya cree el backend para realizar el proceso de creación de un nuevo usuario| no hubo bloqueante| Realizar tanto la pantalla de frontend como revisar en detalle la próximo HU|
-|HU002|Tania Catalina Lugo Hernández| Solo cree las variables de la entidad, repositorios, servicio y recurso, sin embargo no he probado su funcionamiento| Estaba terminando la HU anterior | terminar esta HU y poder implementar el frontend|
+|HU001|Tania Catalina Lugo Hernández| Ya cree algunos conceptos del backend para crear usuarios sin embargo el diseño de los mockup lo he desarrollado más| falta de disponibilidad de mi herramienta tecnológica personal| Realizar lo restante del backend revisar en detalle la próximo HU|
+|HU002|Tania Catalina Lugo Hernández| Solo cree las clases de la entidad, repositorios, servicio y recurso, sin embargo no he probado su funcionamiento| Estaba terminando la HU anterior | terminar esta HU y poder implementar el frontend|
 |HU004|Nicolás Ramírez Olmos| Realice todo lo relacionado a la creación, modificación, eliminación y consulta de artículos |no hubo bloqueante |Realizar el desarrollo del próximo HU correspondiente|
 |HU005|Nicolás Ramírez Olmos| No avance en el desarrollo de la HU actual | Estaba terminando la HU anterior para poder dar paso a esta HU |Realizar el desarrollo del próximo HU correspondiente|
