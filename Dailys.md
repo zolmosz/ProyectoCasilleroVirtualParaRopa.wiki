@@ -1,7 +1,7 @@
 ## Dailys del desarrollo del proyecto
 En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto 
 
-# **DAILY N°2**
+# **DAILY N°2 - Sprint 1**
 
 **Fecha:** 22/09/2025 **Hora: 13:00**
 ---
@@ -16,7 +16,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |HU004|Nicolás Ramírez Olmos| No pude avanzar en esta ocasión de manera significativa | Situación personal que me impidió trabajar |Realizar el desarrollo del próximo HU correspondiente|
 |HU005|Nicolás Ramírez Olmos| No avance en el desarrollo de la HU actual | Situación personal que me impidió trabajar | Terminar lo correspondiente a la HU 005|
 
-# **DAILY N°1**
+# **DAILY N°1 - Sprint 1**
 
 **Fecha:** 18/09/2025 **Hora: 9:00**
 ---
