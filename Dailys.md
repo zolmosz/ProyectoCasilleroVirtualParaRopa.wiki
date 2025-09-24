@@ -18,7 +18,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 # **DAILY N°1 - Sprint 1**
 
-**Fecha:** 18/09/2025 **Hora: 9:00**
+**Fecha:** 18/09/2025 **Hora: 13:00**
 ---
 **Invitados:** N.A.
 
