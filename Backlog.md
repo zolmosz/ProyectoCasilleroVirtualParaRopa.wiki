@@ -4,9 +4,9 @@
 |--------|----|------|---------|---------|---------|---------|-------------|
 |[HU001](HU001)| Registrar usuario en la aplicación móvil | M | X |   |   |   | Tania |
 |[HU002](HU002)| Inicio de sesión | S | X |   |   |   | Tania |
-|[HU003](HU003)| Recuperar y cambiar contraseña | S |   | X |   |   | Nicolas |
+|[HU003](HU003)| Recuperar y cambiar contraseña | S | X |  |   |   | Nicolas |
 |[HU004](HU004)| Añadir, modificar, mostrar y eliminar artículos | S | X |  |   |   | Nicolas |
-|[HU005](HU005)| Crear y administrar casillero virtual | L | X |   |   |   | Nicolas |
+|[HU005](HU005)| Crear y administrar casillero virtual | L |  | X |   |   | Nicolas |
 |[HU006](HU006)| Explorar marcas, outlets y ofertas | L |   | X |   |   | Tania |
 |[HU007](HU007)| Buscar productos específicos | M |   | X |   |   | Nicolas |
 |[HU008](HU008)| Calcular capacidad de envío | M |   |   | X |   | Tania |
