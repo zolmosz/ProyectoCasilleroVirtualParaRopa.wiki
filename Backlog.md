@@ -17,6 +17,7 @@
 |[HU013](HU013)| Recibir notificaciones de estado | M |  |   | X |   | Nicolas |
 |[HU014](HU014)| Consultar historial de compras | M |   |   |   | X | Tania |
 
+# Sprint Backlog (1)
 
 | Código | HU | PHU* | Responsable |
 |--------|----|------|-------------|
