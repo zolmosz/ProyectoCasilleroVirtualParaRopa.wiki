@@ -13,6 +13,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |--|--|--|--|--|
 |HU001|Tania Catalina Lugo Hernández| Realice la creación del frontend desde el framework| No hubo bloqueante| Realizar la conexión entre el back y el frontend|
 |HU002|Tania Catalina Lugo Hernández| Realice la creación del frontend desde el framework| No hubo bloqueante| Realizar la conexión entre el back y el frontend|
+|HU006|Tania Catalina Lugo Hernández| No pude avanzar | Problemas con el frontend | Terminar la revisión del frontend|
 |HU004|Nicolás Ramírez Olmos| Realicé cambios en el backend para las pruebas con el front| No hubo bloqueante |Realizar cambios en el back para solucionar problemas de conexión con el front|
 |HU005|Nicolás Ramírez Olmos| Volví a revisar el funcionamiento del back | No hubo bloqueante | Realizar cambios en el back para solucionar problemas de conexión con el front|
 
