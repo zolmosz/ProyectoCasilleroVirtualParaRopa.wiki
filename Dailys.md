@@ -16,7 +16,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |HU006|Tania Catalina Lugo Hernández| No pude avanzar | Problemas con el frontend | Terminar la revisión del frontend|
 |HU003|Nicolás Ramírez Olmos| Realicé cambios en el backend para las pruebas con el front| No hubo bloqueante |Realizar cambios en el back para solucionar problemas de conexión con el front|
 |HU004|Nicolás Ramírez Olmos| Volví a revisar el funcionamiento del back | No hubo bloqueante | Realizar cambios en el back para solucionar problemas de conexión con el front|
-|HU005|Nicolás Ramírez Olmos| Volví a revisar el funcionamiento del back | No hubo bloqueante | Realizar cambios en el back para solucionar problemas de conexión con el front|
+|HU005|Nicolás Ramírez Olmos| Hice unos adelantos de los servicios del backend | No hubo bloqueante | Terminar el back y realizar pruebas|
 
 # **-- FIN SPRINT 1 --**
 
