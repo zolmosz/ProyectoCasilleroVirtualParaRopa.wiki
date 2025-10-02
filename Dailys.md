@@ -11,9 +11,8 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU001|Tania Catalina Lugo Hernández| Complete lo relacionado con el backend de la HU| No hubo bloqueante| Realizar lo correspondiente a la próxima HU|
-|HU002|Tania Catalina Lugo Hernández| Complete lo relacionado con el backend de la HU | No hubo bloqueante | terminar las pruebas de la HU y poder implementar el frontend|
-|HU004|Nicolás Ramírez Olmos| Terminé las pruebas para validar el backend y realice una prueba de implementación del frontend| No hubo bloqueante |Realizar el desarrollo de la próxima HU correspondiente|
+|HU006|Tania Catalina Lugo Hernández| Complete lo relacionado con el backend de la HU| No hubo bloqueante| Realizar lo correspondiente a la próxima HU|
+|HU005|Nicolás Ramírez Olmos| Terminé las pruebas para validar el backend y realice una prueba de implementación del frontend| No hubo bloqueante |Realizar el desarrollo de la próxima HU correspondiente|
 |HU005|Nicolás Ramírez Olmos| Complete lo relacionado con el backend | No hubo bloqueante | Terminar lo correspondiente a la HU 005|
 
 
