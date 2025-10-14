@@ -1,6 +1,23 @@
 ## Dailys del desarrollo del proyecto
 En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto 
 
+# **DAILY N°5 - Sprint 2**
+
+**Fecha:** 14/10/2025 **Hora: 9:40**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU001|Tania Catalina Lugo Hernández| Finalicé esta tarea completamente | No hubo bloqueante| Continuar con el front de la HU006|
+|HU002|Tania Catalina Lugo Hernández| Finalicé esta tarea completamente| No hubo bloqueante| Continuar con el front de la HU006|
+|HU006|Tania Catalina Lugo Hernández| Realicé el front para poder ubicar la distribución de las marcas en la app | No tuve bloqueantes | Realizar el back para conectarlo con el front|
+|HU003|Nicolás Ramírez Olmos| Terminé de configurar el backend| No hubo bloqueante |Realizar la conexión con el front|
+|HU004|Nicolás Ramírez Olmos| Volví a revisar el funcionamiento del back | No hubo bloqueante | Realizar la pantalla de front|
+|HU005|Nicolás Ramírez Olmos| No avancé en esta HU | Estaba revisando las anteriores HU | Terminar las anteriores HU para poder profundizar en esta|
+
 # **DAILY N°4 - Sprint 2**
 
 **Fecha:** 30/09/2025 **Hora: 13:30**
