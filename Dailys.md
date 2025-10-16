@@ -1,6 +1,20 @@
 ## Dailys del desarrollo del proyecto
 En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto 
 
+# **DAILY N°6 - Sprint 2**
+
+**Fecha:** 16/10/2025 **Hora: --:-- **
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU006|Tania Catalina Lugo Hernández|  |  | |
+|HU004|Nicolás Ramírez Olmos|  |  | |
+|HU005|Nicolás Ramírez Olmos| | | |
+
 # **DAILY N°5 - Sprint 2**
 
 **Fecha:** 14/10/2025 **Hora: 9:40**
