@@ -65,8 +65,8 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU004|Nicolás Ramírez Olmos|Avancé en la estructuración del backend de gestión de artículos de la HU004.|Situación personal que me impidió completar la tarea.|Revisar la HU005.|
-|HU002|Tania Catalina Lugo Hernández|Implementé las entidades, servicios y pruebas iniciales del inicio de sesión en la HU002.|Trabajo relacionado con otra asignatura.|Revisar la HU006.|
+|HU004|Nicolás Ramírez Olmos|No avancé en la estructuración del backend de gestión de artículos de la HU004.|Situación personal que me impidió completar la tarea.|Revisar la deuda técnica faltante.|
+|HU002|Tania Catalina Lugo Hernández|No implementé las entidades, servicios y pruebas iniciales del inicio de sesión en la HU002.|Trabajo relacionado con otra asignatura.|Revisar la deuda técnica faltante.|
 
 # **DAILY N°1 - Sprint 1**
 
