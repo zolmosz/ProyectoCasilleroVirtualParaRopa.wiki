@@ -3,7 +3,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 # **DAILY N°6 - Sprint 2**
 
-**Fecha:** 16/10/2025 **Hora: --:-- **
+**Fecha:** 16/10/2025 **Hora: 13:00 **
 ---
 **Invitados:** N.A.
 
