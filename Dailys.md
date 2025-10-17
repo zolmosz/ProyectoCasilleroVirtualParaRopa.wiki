@@ -52,8 +52,8 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU003|Nicolás Ramírez Olmos|Realicé el frontend correspondiente a la recuperación y cambio de contraseña en la HU003.|No hubo bloqueante.|Revisar la HU004.|
-|HU001|Tania Catalina Lugo Hernández|Desarrollé el backend del registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
+|HU003|Nicolás Ramírez Olmos|Se realizó la conexión entre el backend y el frontend para la recuperación y cambio de contraseña en la HU003.|No hubo bloqueante.|Revisar la HU004.|
+|HU001|Tania Catalina Lugo Hernández|Se realizó la conexión entre el backend y el frontend del registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
 
 # **DAILY N°2 - Sprint 1**
 
@@ -80,5 +80,3 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |--|--|--|--|--|
 |HU003|Nicolás Ramírez Olmos|Inicié la configuración del backend para la recuperación y cambio de contraseña en la HU003.|No hubo bloqueante.|Revisar la HU004.|
 |HU001|Tania Catalina Lugo Hernández|Desarrollé el frontend inicial para el registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
-
-
