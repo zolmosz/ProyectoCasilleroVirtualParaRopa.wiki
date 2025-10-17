@@ -11,8 +11,8 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU007|Nicolás Ramírez Olmos|Realicé las pruebas de búsqueda y filtrado de productos en la HU007.|No hubo bloqueante.|Revisar la HU009.|
-|HU006|Tania Catalina Lugo Hernández|Realicé ajustes finales en el front de exploración de marcas y ofertas de la HU006.|No hubo bloqueante.|Revisar la HU008.|
+|HU007|Nicolás Ramírez Olmos|Desarrollé el frontend para las pruebas de búsqueda y filtrado de productos en la HU007.|No hubo bloqueante.|Revisar la HU009.|
+|HU006|Tania Catalina Lugo Hernández|Finalicé el backend de exploración de marcas y ofertas para la HU006.|No hubo bloqueante.|Revisar la HU008.|
 
 # **DAILY N°5 - Sprint 2**
 
@@ -25,7 +25,7 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
 |HU005|Nicolás Ramírez Olmos|Realicé el backend para la creación y administración del casillero virtual en la HU005.|No hubo bloqueante.|Revisar la HU007.|
-|HU006|Tania Catalina Lugo Hernández|Realicé el front de la sección para explorar marcas y outlets en la HU006.|No tuve bloqueantes.|Revisar la HU008.|
+|HU006|Tania Catalina Lugo Hernández|Desarrollé el frontend de la sección para explorar marcas y outlets en la HU006.|No tuve bloqueantes.|Revisar la HU008.|
 
 # **DAILY N°4 - Sprint 2**
 
@@ -37,8 +37,8 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU004|Nicolás Ramírez Olmos|Realicé cambios en el backend para la gestión de artículos (añadir, modificar, eliminar y mostrar) de la HU004.|No hubo bloqueante.|Revisar la HU005.|
-|HU002|Tania Catalina Lugo Hernández|Realicé la creación del frontend y la validación del inicio de sesión de la HU002.|No hubo bloqueante.|Revisar la HU006.|
+|HU004|Nicolás Ramírez Olmos|Realicé el frontend para la gestión de artículos (añadir, modificar, eliminar y mostrar) de la HU004.|No hubo bloqueante.|Revisar la HU005.|
+|HU002|Tania Catalina Lugo Hernández|Desarrollé el backend de inicio de sesión, incluyendo validaciones de autenticación para la HU002.|No hubo bloqueante.|Revisar la HU006.|
 
 # **-- FIN SPRINT 1 --**
 
@@ -52,8 +52,8 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU003|Nicolás Ramírez Olmos|Realicé las pruebas finales del backend para la recuperación y cambio de contraseña en la HU003.|No hubo bloqueante.|Revisar la HU004.|
-|HU001|Tania Catalina Lugo Hernández|Realicé lo correspondiente al backend del registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
+|HU003|Nicolás Ramírez Olmos|Realicé el frontend correspondiente a la recuperación y cambio de contraseña en la HU003.|No hubo bloqueante.|Revisar la HU004.|
+|HU001|Tania Catalina Lugo Hernández|Desarrollé el backend del registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
 
 # **DAILY N°2 - Sprint 1**
 
@@ -79,6 +79,6 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
 |HU003|Nicolás Ramírez Olmos|Inicié la configuración del backend para la recuperación y cambio de contraseña en la HU003.|No hubo bloqueante.|Revisar la HU004.|
-|HU001|Tania Catalina Lugo Hernández|Realicé los conceptos iniciales del backend para el registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
+|HU001|Tania Catalina Lugo Hernández|Desarrollé el frontend inicial para el registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
 
 
