@@ -79,6 +79,6 @@ En este apartado se muestra el correspondiente seguimiento del cumplimiento o de
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
 |HU003|Nicolás Ramírez Olmos|Inicié la configuración del backend para la recuperación y cambio de contraseña en la HU003.|No hubo bloqueante.|Revisar la HU004.|
-|HU001|Tania Catalina Lugo Hernández|No realicé los conceptos iniciales del backend para el registro de usuarios en la HU001.|Falta de disponibilidad de herramienta tecnológica personal.|Revisar la HU002.|
+|HU001|Tania Catalina Lugo Hernández|Realicé los conceptos iniciales del backend para el registro de usuarios en la HU001.|No hubo bloqueante.|Revisar la HU002.|
 
 
