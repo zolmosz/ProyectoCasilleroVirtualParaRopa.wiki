@@ -1,3 +1,6 @@
+## Dailys del desarrollo del proyecto para el sprint 1
+En este apartado se muestra el correspondiente seguimiento del cumplimiento o desarrollo de las HU correspondientes del proyecto para el sprint número 1
+
 # **DAILY N°3 - Sprint 1**
 
 **Fecha:** 25/09/2025 **Hora: 10:30**
