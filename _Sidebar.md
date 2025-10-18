@@ -10,6 +10,5 @@
 * [Sprint Backlog 1](Sprint-Backlog-1)
 * [Sprint Backlog 2](Sprint-Backlog-2)
 ## Desarrollo
-* [Dailys](Dailys)
 * [Dailys Sprint 1](Dailys-Sprint-1)
 * [Dailys Sprint 2](Dailys-Sprint-2)
