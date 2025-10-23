@@ -10,3 +10,4 @@
 | RQ-8   | Una vez seleccionadas todas las prendas a comprar desde el panel del casillero virtual, al aprobar la compra se mostrará una ventana de resumen de todos los productos a pagar, en esta se incluirá información de peso, costo, tipo de prendas, lugar de entrega y tiempo estimado de llegada. | Usuario | Cliente |
 | RQ-9   | El sistema debe permitir al usuario cancelar o modificar la compra en la ventana de resumen si ocurre un cambio de opinión a último momento. | Sistema | Cliente |
 | RQ-10   | El sistema debe permitir al usuario cerrar sesión de la plataforma en cualquier momento exceptuando durante el proceso de aprobación de una compra. | Sistema| Cliente |
+| RQ-11   | El sistema debe permitir al usuario ingresar a una pasarela de pagos después de ingresar los productos al casillero. | Sistema| Cliente |
