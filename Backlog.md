@@ -9,7 +9,7 @@
 |[HU005](HU005)| Crear y administrar casillero virtual | L |  | X |   |   | Nicolas |
 |[HU006](HU006)| Explorar marcas, outlets y ofertas | L |   | X |   |   | Tania |
 |[HU007](HU007)| Buscar productos específicos | M |   | X |   |   | Nicolas |
-|[HU008](HU008)| Calcular capacidad de envío | M |   |   | X |   | Tania |
+|[HU008](HU008)| Calcular capacidad de envío | M |   | X |  |   | Tania |
 |[HU009](HU009)| Calcular costo de envío estimado | L |   |   | X |   | Nicolas |
 |[HU010](HU010)| Confirmar compra desde el casillero | L |   |   | X |   | Tania |
 |[HU011](HU011)| Editar perfil personal | M |   |   |   | X | Tania |
