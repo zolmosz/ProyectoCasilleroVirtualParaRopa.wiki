@@ -31,9 +31,9 @@ El objetivo de este Sprint fue implementar la funcionalidad completa de gestiona
 
 ### Requerimientos Funcionales Implementados
 
-- Permitir a los clientes crear y administrar su casillero virtual donde podrán agregar, editar o eliminar prendas seleccionadas antes de realizar la importación.  
-- Permitir a los clientes visualizar un catálogo de prendas filtrando por marca, talla, color, precio y tipo de prenda.  
-- Una vez seleccionadas todas las prendas a comprar desde el panel del casillero virtual, al aprobar la compra se mostrará una ventana de resumen de todos los productos a pagar, en esta se incluirá información de peso, costo, tipo de prendas, lugar de entrega y tiempo estimado de llegada.  
+- RQ-3: Permitir a los clientes crear y administrar su casillero virtual donde podrán agregar, editar o eliminar prendas seleccionadas antes de realizar la importación.  
+- RQ-4: Permitir a los clientes visualizar un catálogo de prendas filtrando por marca, talla, color, precio y tipo de prenda.  
+- RQ-8: Una vez seleccionadas todas las prendas a comprar desde el panel del casillero virtual, al aprobar la compra se mostrará una ventana de resumen de todos los productos a pagar, en esta se incluirá información de peso, costo, tipo de prendas, lugar de entrega y tiempo estimado de llegada.  
 
 ---
 
