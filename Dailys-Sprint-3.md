@@ -1,6 +1,19 @@
-# **DAILY N°910 - Sprint 3**
+# **DAILY N°11 - Sprint 3**
 
-**Fecha:** 30/10/2025 **Hora: 13:00**
+**Fecha:** 6/11/2025 **Hora: 9:00**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU013|Nicolás Ramírez Olmos| Comprobé el funcionamiento de las notificaciones del pedido. |No hubo bloqueante.| Revisar si no existen otros errores en otras funciones. |
+|HU010|Tania Catalina Lugo Hernández| Realicé cambios en las pantallas relacionadas para mostrar la confirmación del pedido |No hubo bloqueante.| Revisar si existen algún fallo en relación con el back y los cambios realizados.|
+
+# **DAILY N°10 - Sprint 3**
+
+**Fecha:** 4/11/2025 **Hora: 13:00**
 ---
 **Invitados:** N.A.
 
