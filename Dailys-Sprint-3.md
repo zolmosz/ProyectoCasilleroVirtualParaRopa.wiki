@@ -1,3 +1,30 @@
+# **DAILY N°910 - Sprint 3**
+
+**Fecha:** 30/10/2025 **Hora: 13:00**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU009|Nicolás Ramírez Olmos| Realicé un cambio en el front que no permitía ver el verdadero costo estimado. |No hubo bloqueante.| Hacer pruebas de funcionamiento.|
+|HU010|Tania Catalina Lugo Hernández| Realicé las pruebas de funcionamiento de la confirmación del pedido. |No hubo bloqueante.| Revisar si existen algún fallo en relación con otras funcionalidades de la app.|
+
+# **DAILY N°9 - Sprint 3**
+
+**Fecha:** 30/10/2025 **Hora: 9:30**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU013|Nicolás Ramírez Olmos| Realicé la presentación en el front de como se evidencia el estado del envío. |No hubo bloqueante.| Hacer pruebas de funcionamiento.|
+|HU010|Tania Catalina Lugo Hernández| Corregi errores de conexión entre el back y el front para confirmar los pedidos. |No hubo bloqueante.| Hacer pruebas de funcionamiento.|
+
+
 # **DAILY N°8 - Sprint 3**
 
 **Fecha:** 28/10/2025 **Hora: 9:30**
