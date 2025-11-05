@@ -1,8 +1,8 @@
-# Sprint Backlog (2)
+# Sprint Backlog (3)
 
 | Código | HU | PHU* | Responsable |
 |--------|----|------|-------------|
-| [HU005](HU005) | Crear y administrar casillero virtual | L | Nicolás |
-| [HU006](HU006) | Explorar marcas, outlets y ofertas | L | Tania |
-| [HU007](HU007) | Buscar productos específicos | M | Nicolás |
-| [HU008](HU008) | Calcular capacidad de envío | M | Tania |
+| [HU009](HU009) | Calcular costo de envío estimado | L | Nicolás |
+| [HU010](HU010) | Confirmar compra desde el casillero | L | Tania |
+| [HU013](HU013) | Recibir notificaciones de estado | M | Nicolás |
+
