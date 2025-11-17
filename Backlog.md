@@ -17,26 +17,6 @@
 |[HU013](HU013)| Recibir notificaciones de estado | M |  |   | X |   | Nicolas |
 |[HU014](HU014)| Consultar historial de compras | M |   |   |   | X | Tania |
 
-# Sprint Backlog (1)
-
-| Código | HU | PHU* | Responsable |
-|--------|----|------|-------------|
-| [HU001](HU001) | Registrar usuario en la aplicación móvil | M |  Tania  |
-| [HU002](HU002) | Inicio de sesión | S | Tania |
-| [HU003](HU003) | Recuperar y cambiar contraseña  | S | Nicolas |
-| [HU004](HU004) | Añadir, modificar, mostrar y eliminar artículos | S |  Nicolas  |
-
-# Sprint Backlog (2)
-
-| Código | HU | PHU* | Responsable |
-|--------|----|------|-------------|
-| [HU005](HU005) | Crear y administrar casillero virtual | L | Nicolás |
-| [HU006](HU006) | Explorar marcas, outlets y ofertas | L | Tania |
-| [HU007](HU007) | Buscar productos específicos | M | Nicolás |
-| [HU008](HU008) | Calcular capacidad de envío | M | Tania |
-
-
-
 
 
 
