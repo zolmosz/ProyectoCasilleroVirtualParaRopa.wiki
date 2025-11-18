@@ -1,6 +1,6 @@
 # **DAILY N°14 - Sprint 3**
 
-**Fecha:** 18/11/2025 **Hora: 9:00**
+**Fecha:** 18/11/2025 **Hora: 9:30**
 ---
 **Invitados:** N.A.
 
@@ -9,7 +9,7 @@
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
 |HU0011|Nicolás Ramírez Olmos| Realicé la pantalla de edición de perfil del usuario y quedo todo funcional. |No hubo bloqueante.| Hacer pruebas de funcionamiento.|
-|HU012|Tania Catalina Lugo Hernández| Realicé las pantallas correspondientes a los métodos de pago ( tarjeta crédito y debito )|No hubo bloqueante.| Revisar si existen algún fallo en relación con el back y los cambios realizados.|
+|HU0012|Tania Catalina Lugo Hernández| Realicé las pantallas correspondientes a los métodos de pago ( tarjeta crédito y debito )|No hubo bloqueante.| Revisar si existen algún fallo en relación con el back y los cambios realizados.|
 
 # **DAILY N°13 - Sprint 3**
 
