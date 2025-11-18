@@ -2,7 +2,7 @@
 
 | Código | HU | PHU* | Sprint1 | Sprint2 | Sprint3 | Sprint4 | Responsable |
 |--------|----|------|---------|---------|---------|---------|-------------|
-| HU001 | Registrar usuario en la aplicación móvil | M | X |   |   |   | Tania |
+|[HU001](HU001)| Registrar usuario en la aplicación móvil | M | X |   |   |   | Tania |
 | HU002 | Inicio de sesión | S | X |   |   |   | Tania |
 | HU003 | Recuperar y cambiar contraseña | S | X |   |   |   | Nicolás |
 | HU004 | Agregar y editar artículos en el casillero | S | X |   |   |   | Nicolás |
