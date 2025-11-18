@@ -101,17 +101,3 @@
 |HU009|Nicolás Ramírez Olmos| Implementé en el front la vista del costo estimado del envío. |No hubo bloqueante.| Integrar con backend.|
 |HU010|Tania Catalina Lugo Hernández| Ajusté la pantalla previa a la confirmación del pago. |No hubo bloqueante.| Integrar con backend.|
 
----
-
-# **DAILY N°7 - Sprint 3**
-
-**Fecha:** 28/10/2025 **Hora: 9:00**  
----  
-**Invitados:** N.A.
-
-**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
-
-|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
-|--|--|--|--|--|
-|HU009|Nicolás Ramírez Olmos| Revisión y entendimiento completo de la HU009. |No hubo bloqueante.| Empezar desarrollo.|
-|HU010|Tania Catalina Lugo Hernández| Revisión y entendimiento completo de la HU010. |No hubo bloqueante.| Empezar desarrollo.|
