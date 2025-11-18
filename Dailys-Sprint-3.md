@@ -1,3 +1,42 @@
+# **DAILY N°14 - Sprint 3**
+
+**Fecha:** 18/11/2025 **Hora: 9:00**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU0011|Nicolás Ramírez Olmos| Realicé la pantalla de edición de perfil del usuario y quedo todo funcional. |No hubo bloqueante.| Hacer pruebas de funcionamiento.|
+|HU012|Tania Catalina Lugo Hernández| Realicé las pantallas correspondientes a los métodos de pago ( tarjeta crédito y debito )|No hubo bloqueante.| Revisar si existen algún fallo en relación con el back y los cambios realizados.|
+
+# **DAILY N°13 - Sprint 3**
+
+**Fecha:** 13/11/2025 **Hora: 9:00**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU009|Nicolás Ramírez Olmos| Realicé la función donde el usuario puede validar antes de pagar el costo de la importación de las prendas que tiene en el carrito. |No hubo bloqueante.| Hacer pruebas de funcionamiento.|
+|HU010|Tania Catalina Lugo Hernández| Realicé los últimos cambios en las pantallas relacionadas para mostrar la confirmación del pedido y ver el estado de este |No hubo bloqueante.| Revisar si existen algún fallo en relación con el back y los cambios realizados.|
+
+# **DAILY N°12 - Sprint 3**
+
+**Fecha:** 11/11/2025 **Hora: 9:20**
+---
+**Invitados:** N.A.
+
+**Asistentes:** (Developers) Nicolás Ramírez Olmos y Tania Catalina Lugo Hernández
+
+|HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
+|--|--|--|--|--|
+|HU004|Nicolás Ramírez Olmos| Realicé un cambio en las validaciones para la creación, edición de los artículos esto era una deuda técnica. |No hubo bloqueante.| Hacer pruebas de funcionamiento.|
+|HU006|Tania Catalina Lugo Hernández| Realice el arreglo de la pantalla home donde se exploran las marcas que era una deuda técnica. |No hubo bloqueante.| Revisar si existen algún fallo en relación con otras funcionalidades de la app.|
+
 # **DAILY N°11 - Sprint 3**
 
 **Fecha:** 6/11/2025 **Hora: 9:00**
