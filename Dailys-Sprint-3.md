@@ -8,8 +8,8 @@
 
 |HU|Developer|¿Qué ha hecho?|¿Existe algún bloqueante?|¿Qué voy a hacer?|
 |--|--|--|--|--|
-|HU011|Nicolás Ramírez Olmos| Realicé la pantalla de edición del perfil del usuario, quedando completamente funcional. |No hubo bloqueante.| Realizar pruebas adicionales de usabilidad.|
-|HU012|Tania Catalina Lugo Hernández| Realicé las pantallas correspondientes a los métodos de pago (tarjeta crédito y débito). |No hubo bloqueante.| Validar flujo completo de pago visual.|
+|HU011|Nicolás Ramírez Olmos| Realicé la pantalla de edición del perfil del usuario, quedando completamente funcional. |No hubo bloqueante.||
+|HU012|Tania Catalina Lugo Hernández| Realicé las pantallas correspondientes a los métodos de pago (tarjeta crédito y débito). |No hubo bloqueante.||
 
 ---
 
