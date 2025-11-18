@@ -2,20 +2,20 @@
 
 | Código | HU | PHU* | Sprint1 | Sprint2 | Sprint3 | Sprint4 | Responsable |
 |--------|----|------|---------|---------|---------|---------|-------------|
-|[HU001](HU001)| Registrar usuario en la aplicación móvil | M | X |   |   |   | Tania |
-|[HU002](HU002)| Inicio de sesión | S | X |   |   |   | Tania |
-|[HU003](HU003)| Recuperar y cambiar contraseña | S | X |  |   |   | Nicolas |
-|[HU004](HU004)| Añadir, modificar, mostrar y eliminar artículos | S | X |  |   |   | Nicolas |
-|[HU005](HU005)| Crear y administrar casillero virtual | L |  | X |   |   | Nicolas |
-|[HU006](HU006)| Explorar y listar marcas | L |   | X |   |   | Tania |
-|[HU007](HU007)| Buscar productos específicos | M |   | X |   |   | Nicolas |
-|[HU008](HU008)| Calcular capacidad de envío | M |   | X |  |   | Tania |
-|[HU009](HU009)| Calcular costo de envío estimado | L |   |   | X |   | Nicolas |
-|[HU010](HU010)| Confirmar compra desde el casillero | L |   |   | X |   | Tania |
-|[HU011](HU011)| Editar perfil personal | M |   |   |   | X | Tania |
-|[HU012](HU012)| Gestionar métodos de pago | L |   |   |   | X | Nicolas |
-|[HU013](HU013)| Recibir notificaciones de estado | M |  |   | X |   | Nicolas |
-|[HU014](HU014)| Consultar historial de compras | M |   |   |   | X | Tania |
+| HU001 | Registrar usuario en la aplicación móvil | M | X |   |   |   | Tania |
+| HU002 | Inicio de sesión | S | X |   |   |   | Tania |
+| HU003 | Recuperar y cambiar contraseña | S | X |   |   |   | Nicolás |
+| HU004 | Agregar y editar artículos en el casillero | S | X |   |   |   | Nicolás |
+| HU005 | Eliminar artículos del casillero | S |   | X |   |   | Nicolás |
+| HU006 | Explorar marcas disponibles | L |   | X |   |   | Tania |
+| HU007 | Buscar marca por nombre | M |   | X |   |   | Nicolás |
+| HU008 | Ver costo estimado de importación al agregar prendas | M |   | X |   |   | Tania |
+| HU009 | Calcular costo estimado sin agregar prendas | L |   |   | X |   | Nicolás |
+| HU010 | Confirmar compra desde el casillero | L |   |   | X |   | Tania |
+| HU011 | Editar perfil personal | M |   |   |   | X | Tania |
+| HU012 | Seleccionar método de pago | L |   |   |   | X | Nicolás |
+| HU013 | Recibir notificaciones de estado | M |   |   | X |   | Nicolás |
+| HU014 | Consultar historial de compras | M |   |   |   | X | Tania |
 
 
 
