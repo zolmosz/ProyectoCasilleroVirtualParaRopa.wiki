@@ -22,10 +22,10 @@ El objetivo de este Sprint fue implementar la funcionalidad completa de gestiona
 
 | Código | Nombre de la Historia | Estado | Responsable |
 |---|---|---|---|
-| HU005 | Crear y administrar casillero virtual | Completada | nramirezo3@ucentral.edu.co |
-| HU006 | Explorar marcas, outlets y ofertas | Completada | tlugoh@ucentral.edu.co |
-| HU007 | Buscar productos específicos | Completada | nramirezo3@ucentral.edu.co |
-| HU008 | Calcular capacidad de envío | Completada | tlugoh@ucentral.edu.co |
+| HU005 | Eliminar artículos del casillero | Completada | nramirezo3@ucentral.edu.co |
+| HU006 | Explorar marcas disponibles | Completada | tlugoh@ucentral.edu.co |
+| HU007 | Buscar marca por nombre | Completada | nramirezo3@ucentral.edu.co |
+| HU008 | Ver costo estimado de importación al agregar prendas | Completada | tlugoh@ucentral.edu.co |
 
 ---
 
