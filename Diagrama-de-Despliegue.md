@@ -5,9 +5,9 @@ El diagrama de despliegue muestra una estructura lógica de lo que es la arquite
 
 El procesamiento de las tareas o servicios se distribuye en los siguiente segmentos:
 
-* APK: Ejecuta la parte relacionada con el front conectado a los respectivos llamados a los endpoints del back
-* Backend Java/Quarkus: Este back se puede desplegar de manera local de momento.
-* Base de datos (PostgreSQL / Render): Gestiona el almacenamiento de la información manipulada por el back pero enviada desde el front.
+- APK: Ejecuta la parte relacionada con el front conectado a los respectivos llamados a los endpoints del back
+- Backend Java/Quarkus: Este back se puede desplegar de manera local de momento.
+- Base de datos (PostgreSQL / Render): Gestiona el almacenamiento de la información manipulada por el back pero enviada desde el front.
 
 ## Arquitectura General del Despliegue
 
