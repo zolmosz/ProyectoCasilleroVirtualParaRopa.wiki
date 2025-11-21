@@ -1,2 +1,2 @@
 
-<img width="361" height="573" alt="DiagramaDespliegueUpper" src="https://github.com/user-attachments/assets/3ae23619-3b19-4ee8-aa36-5ffa97414dd6" />
+![Diagrama de Despliegue - Upper](https://github.com/user-attachments/assets/d86b1a8f-a49d-4129-a5da-292ac94d96f3)
