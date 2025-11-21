@@ -11,7 +11,7 @@ El procesamiento de las tareas o servicios se distribuye en los siguiente segmen
 
 ## Arquitectura General del Despliegue
 
-1-Dispositivo Android
+_1-_Dispositivo Android
  En este se ejecuta el APK y se consumen los respectivos servicios creados en el backend por medio de la interfaz de usuario.
 
 2-Servidor Backend (JAR)
