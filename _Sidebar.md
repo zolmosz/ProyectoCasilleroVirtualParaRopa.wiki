@@ -10,6 +10,8 @@
 * [Sprint Backlog 1](Sprint-Backlog-1)
 * [Sprint Backlog 2](Sprint-Backlog-2)
 * [Sprint Backlog 3](Sprint-Backlog-3)
+## Diseño UML de la solución
+* [Diagrama de Despliegue](Diagrama-de-Despliegue)
 ## Desarrollo
 * [Dailys Sprint 1](Dailys-Sprint-1)
 * [Dailys Sprint 2](Dailys-Sprint-2)
