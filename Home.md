@@ -17,3 +17,6 @@ El backend al ser desarrollado en Quarkus es basado en el lenguaje de programaci
 ## Frontend
 
 Como se hizo mención anteriormente, se utilizó Flutter basado en el lenguaje Dart para desarrollar la aplicación móvil, en esta se dejaron registradas las respectivas pantallas la creación de usuarios, revisión de las marcas, agregar productos o artículos de dichas marcas, una pasarela de pagos (simulada) y un estado final de cómo es el resultado final de la venta realizada, en cada pantalla correspondiente se presentan los datos de los costos, las cantidades y todos los gastos adicionales de importación de los productos; siendo más técnicos ahora, el front se conecta por medio de los llamados al back y todas las modificaciones que se realizan en este apartado, quedan registradas inmediatamente en la base de datos en la nube (render para ser concretos).
+
+Cabe resaltar que este front se alojó en otro repositorio en github, este se encuentra en el siguiente enlace:
+[Repositorio Front] (https://github.com/tlugoh-blip/front_casillero_virtual)
