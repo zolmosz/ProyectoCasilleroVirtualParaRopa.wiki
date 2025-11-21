@@ -9,13 +9,13 @@ El procesamiento de las tareas o servicios se distribuye en los siguiente segmen
 - Backend Java/Quarkus: Este back se puede desplegar de manera local de momento.
 - Base de datos (PostgreSQL / Render): Gestiona el almacenamiento de la información manipulada por el back pero enviada desde el front.
 
-## Arquitectura General del Despliegue
+# Arquitectura General del Despliegue
 
-1. Dispositivo Android
+#1. Dispositivo Android
  * En este se ejecuta el APK y se consumen los respectivos servicios creados en el backend por medio de la interfaz de usuario.
 
-2. Servidor Backend (JAR)
+#2. Servidor Backend (JAR)
  * Este fue construido en Quarkus y se encarga de exponer todos los endpoints REST para gestionar los usuarios, sus compras y el historial de dichas compras.
 
-3. Base de Datos PostgreSQL (Render)
+#3. Base de Datos PostgreSQL (Render)
  * Se encuentra la base de datos desplegada propiamente en un servicio en la nube llamado "Render" y almacena todos los datos ingresados desde el APK y procesados por los correspondientes endpoints.
