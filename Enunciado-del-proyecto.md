@@ -15,4 +15,5 @@ Con la aplicación los usuarios podrán:
 En resumen, nuestro proyecto busca ofrecer una experiencia de compra más sencilla, confiable y personalizada, acercando a las personas a la moda internacional sin las dificultades que normalmente implica comprar ropa importada, y con la ventaja de tener claridad sobre el costo real de traer sus prendas.
 
 
-Grabación de pantalla 2025-11-20 a las 10.57.44 p.m.
+El video explicativo de la funcionalidad del aplicativo movil pueden encontrarlo en https://youtu.be/NkyAeVrnnQs
+
